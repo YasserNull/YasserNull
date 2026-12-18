@@ -10,7 +10,7 @@ An Algerian obsessed with creating open-source projects 😺
 
 # Contact
 
-Discord: `@yasserdz77_`
+Discord: `@yassernull`
 
 Instagram: `@yasser._c`
 
